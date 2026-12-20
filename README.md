@@ -13,14 +13,14 @@ With a thing for design, inspired by clean and functional ideas, I build systems
 ```
 [ LANGUAGES BREAKDOWN ]
 
-JavaScript   --> 402,177 lines
-TypeScript   --> 427,535 lines
+JavaScript   --> 402,381 lines
+TypeScript   --> 431,832 lines
 JSX          --> 20,576 lines
 Vue.js       --> 7,938 lines
 PHP          --> 5,248 lines
 Other        --> 10,161 lines
 
-[ TOTAL LINES OF CODE: 873,635 ]
+[ TOTAL LINES OF CODE: 878,136 ]
 ```
 <!-- LANGUAGES BREAKDOWN END -->
 
