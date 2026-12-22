@@ -1,31 +1,18 @@
-# Hey There <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Love-You%20Gesture.png" alt="Love-You Gesture" width="35" height="35" />
+### Hi, I'm Arham.
 
-I'm Arham, a **Software Developer** mainly working with 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) & its frameworks.  
-JavaScript is my go-to, but I also explore other technologies when needed.
+I'm a software engineer and a bit of a designer (still learning that part).
 
-With a thing for design, inspired by clean and functional ideas, I build systems, UIs, and interactions while exploring the creative side of tech.
+Currently working on AI + IoT products. On the side, I'm building [TenderLayer](https://tenderlayer.com), my first desktop app.
 
-### Code in Numbers  
-> Lines written, bugs fixed, projects built. Auto-updated weekly.
+#### A few open source projects I've built:
 
-<!-- LANGUAGES BREAKDOWN START -->
-```
-[ LANGUAGES BREAKDOWN ]
+[Studio Admin](https://github.com/arhamkhnz/next-shadcn-admin-dashboard) - A shadcn/ui admin dashboard for Next.js and TanStack Start.<br/>
+[Inspectcn](https://github.com/shadcn-labs/inspectcn) - A Chrome extension to extract shadcn themes from websites.<br/>
+[Abztract](https://github.com/arhamkhnz/abztract) - A playground for generating abstract shapes.<br/>
+[GitHub Code Analyzer](https://github.com/arhamkhnz/github-code-analyzer) - A GitHub Action for counting lines of code across repositories.
 
-JavaScript   --> 402,381 lines
-TypeScript   --> 431,832 lines
-JSX          --> 20,576 lines
-Vue.js       --> 7,938 lines
-PHP          --> 5,248 lines
-Other        --> 10,161 lines
+More projects and little experiments at [arhamkhnz.com](https://arhamkhnz.com).
 
-[ TOTAL LINES OF CODE: 878,136 ]
-```
-<!-- LANGUAGES BREAKDOWN END -->
+#### Elsewhere
 
-
-### Want to connect?  
-Drop me a mail at [md.arhamkhan09@gmail.com](mailto:md.arhamkhan09@gmail.com).  
-
-Elsewhere, I’m `arhamkhnz` pretty much everywhere.  
+[`Website`](https://arhamkhnz.com) [`X`](https://x.com/arhamkhnz) [`Email`](mailto:md.arhamkhan09@gmail.com) [`Schedule a call`](https://cal.com/arhamkhnz/intro-call)
